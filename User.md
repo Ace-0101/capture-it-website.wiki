@@ -76,7 +76,6 @@
     * When I enter text into the search bar
       * Then products that contain that text anywhere in their name will be live loaded onto the page, replacing the usual list of 
        products that are listed
-
     * When my search for a phrase/word that no product contains
       * Then I will see no products, only the message ':( No results found'
 # Products Page
