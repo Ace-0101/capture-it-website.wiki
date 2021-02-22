@@ -31,6 +31,9 @@ Schema for Postgresql using Sequelize ORM
 | createdAt   | datetime  | not null              |
 | updatedAt   | datetime  | not null              |
 
+* Sequelize `belongsTo` `Users` association 
+* Sequelize `belongsToMany` `Users` through `ProductMakers` association
+* Sequelize `belongsTo` `Comments` association 
 
 ## ProductMakers
 
@@ -42,6 +45,10 @@ Schema for Postgresql using Sequelize ORM
 | createdAt   | datetime  | not null              |
 | updatedAt   | datetime  | not null              |
 
+* productId `references` `Products` table
+* userId `references` `Users` table
+* Sequelize `belongsTo` `Products` association
+* Sequelize `belongsTo` `Users` association
 
 ## Comments
 
