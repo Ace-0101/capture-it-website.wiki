@@ -2,7 +2,7 @@
 
 Schema for Postgresql using Sequelize ORM
 
-![alt text](https://github.com/Ace-0101/capture-it-website/blob/main/database-schemaogd.png?raw=true)
+![alt text](https://github.com/Ace-0101/capture-it-website/blob/main/database-schemagudg.png?raw=true)
 
 ## Users
 
