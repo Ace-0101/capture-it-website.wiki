@@ -17,6 +17,9 @@ Schema for Postgresql using Sequelize ORM
 | createdAt      | datetime  | not null              |
 | updatedAt      | datetime  | not null              |
 
+* Sequelize `belongsToMany` `followers` through `followers` association 
+* Sequelize `hasMany` `Comments` association 
+* Sequelize `hasMany` `Products` association 
 
 ## Products
 
