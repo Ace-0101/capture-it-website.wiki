@@ -9,8 +9,7 @@ Schema for Postgresql using Sequelize ORM
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | primary key, not null |
-| firstName      | varchar   | not null              |
-| lastName       | varchar   | not null              |
+| username       | varchar   | not null              |
 | picture        | url       |                       |
 | email          | email     | unique, not null      |
 | bio            | text      |                       |
@@ -53,11 +52,12 @@ Schema for Postgresql using Sequelize ORM
 | updatedAt   | datetime  | not null              |
 
 
-## follower
+## followers
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | primary key, not null |
+| userId      | integer   | not null             |
 | createdAt   | datetime  | not null              |
 | updatedAt   | datetime  | not null              |
 
