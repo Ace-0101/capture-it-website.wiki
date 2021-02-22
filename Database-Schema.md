@@ -61,6 +61,10 @@ Schema for Postgresql using Sequelize ORM
 | createdAt   | datetime  | not null              |
 | updatedAt   | datetime  | not null              |
 
+* sequelize `belongsTo` `Products` association
+* sequelize `belongsTo` `Users` association
+* productId references Products table
+* userId references Users table
 
 ## followers
 
@@ -72,4 +76,6 @@ Schema for Postgresql using Sequelize ORM
 | createdAt   | datetime  | not null              |
 | updatedAt   | datetime  | not null              |
 
-
+* sequelize `belongsTo` `Users` association
+* userId `references` `Users` table
+* followerId `references` `Followers` table
