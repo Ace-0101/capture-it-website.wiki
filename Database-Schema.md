@@ -57,7 +57,8 @@ Schema for Postgresql using Sequelize ORM
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | primary key, not null |
-| userId      | integer   | not null             |
+| userId      | integer   | not null              |
+| followerId  | integer   | not null              |
 | createdAt   | datetime  | not null              |
 | updatedAt   | datetime  | not null              |
 
