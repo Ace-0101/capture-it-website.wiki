@@ -63,8 +63,8 @@ Schema for Postgresql using Sequelize ORM
 
 * sequelize `belongsTo` `Products` association
 * sequelize `belongsTo` `Users` association
-* productId references Products table
-* userId references Users table
+* productId `references` `Products` table
+* userId `references` `Users` table
 
 ## followers
 
